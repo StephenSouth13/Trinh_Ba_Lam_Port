@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Trịnh Bá Lâm - Business Development Expert",
   description:
     "Business Development Expert & Strategic Leader. 8+ years helping companies build sustainable sales strategies, expand partnerships, and achieve smart revenue growth.",
-  generator: "v0.app",
+  generator: "quachthanhlong.com",
   keywords: ["Business Development", "Sales Strategy", "Partnership", "Market Expansion", "Vietnam"],
   openGraph: {
     title: "Trịnh Bá Lâm - Business Development Expert",

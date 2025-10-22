@@ -10,13 +10,11 @@
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",
+    "@radix-ui/react-slot": "^1.2.3",
     "@react-three/drei": "latest",
     "@react-three/fiber": "latest",
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
     "@vercel/analytics": "latest",
-    "autoprefixer": "^10.4.20",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "expo": "latest",
@@ -27,12 +25,10 @@
     "lucide-react": "^0.454.0",
     "next": "^15.0.0",
     "next-themes": "latest",
-    "postcss": "^8",
     "react": "^19.0.0-rc-66f6ca1-20241106",
     "react-dom": "^19.0.0-rc-66f6ca1-20241106",
     "react-native": "latest",
     "tailwind-merge": "^2.5.5",
-    "tailwindcss": "^4.1.9",
     "tailwindcss-animate": "^1.0.7",
     "three": "latest",
     "tw-animate-css": "latest",
@@ -40,7 +36,11 @@
   },
   "devDependencies": {
     "@types/node": "^22",
-    "postcss": "^8.5",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8",
+    "tailwindcss": "^4.1.9",
     "typescript": "^5"
   }
 }
